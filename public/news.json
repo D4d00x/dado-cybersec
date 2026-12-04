@@ -1,53 +1,53 @@
 {
-  "lastUpdated": "2026-12-03T06:17:56.402Z",
+  "lastUpdated": "2026-12-04T14:20:59.355Z",
   "articles": [
     {
-      "title": "Kritisk sårbarhet i Apache Axis",
-      "excerpt": "Apache har publicerat säkerhetsuppdateringar gällande en kritisk sårbarhet i det öppna källkodsramverket Apache Axis. [1]",
-      "date": "2026-11-19",
+      "title": "NCSC – CERT-SE veckobrev v.49",
+      "excerpt": "Den 3 december publicerade NCSC information om behovet av att öka takten i övergången till kvantsäker kryptografi. – Sverige är väl förberett för övergången till kvantsäker kryptografi och det finns...",
+      "date": "2026-12-04",
       "category": "Varning",
       "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/11/kritisk-sarbarhet-i-apache.html"
+      "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v49.html"
     },
     {
-      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "excerpt": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker...",
-      "date": "2026-12-02",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "excerpt": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "date": "2026-12-04",
       "category": "Hotbild",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
     },
     {
-      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-      "excerpt": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
-      "date": "2026-12-02",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "excerpt": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "date": "2026-12-04",
       "category": "Praktiska tips",
       "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
+      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
     },
     {
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "excerpt": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of...",
-      "date": "2026-12-01",
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "excerpt": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam...",
+      "date": "2026-12-04",
+      "category": "Praktiska tips",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
+    },
+    {
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "excerpt": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+      "date": "2026-12-03",
+      "category": "Hotbild",
+      "source": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+    },
+    {
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "excerpt": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an...",
+      "date": "2026-12-04",
       "category": "Hotbild",
       "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
-    },
-    {
-      "title": "AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete",
-      "excerpt": "NCSC publicerade i fredags en artikel om AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete. Från flera länder finns rapporter om att AI-verktyget Artex använts vid angrepp...",
-      "date": "2026-11-30",
-      "category": "Varning",
-      "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/11/AI-assisterade-cyberangrepp-och-vikten-av-grundlaggande-cybersakerhetsarbete.html"
-    },
-    {
-      "title": "Patchtisdag november 2026",
-      "excerpt": "Flera leverantörer har släppt sina månatliga säkerhetsuppdateringar för november.",
-      "date": "2026-11-11",
-      "category": "Varning",
-      "source": "CERT-SE",
-      "link": "https://www.cert.se/2026/11/patchtisdag-november-2026.html"
+      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
     }
   ]
 }
