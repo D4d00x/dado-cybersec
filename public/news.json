@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T14:20:59.355Z",
+  "lastUpdated": "2026-12-05T15:14:27.197Z",
   "articles": [
     {
       "title": "NCSC – CERT-SE veckobrev v.49",
@@ -10,12 +10,12 @@
       "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v49.html"
     },
     {
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "excerpt": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "excerpt": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
       "date": "2026-12-04",
       "category": "Hotbild",
       "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
     },
     {
       "title": "OpenEMR healthcare software bugs exploited for credential theft",
@@ -34,20 +34,20 @@
       "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
     },
     {
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "excerpt": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-      "date": "2026-12-03",
-      "category": "Hotbild",
-      "source": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "excerpt": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15,...",
+      "date": "2026-12-05",
+      "category": "Nyheter",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
     },
     {
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "excerpt": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an...",
-      "date": "2026-12-04",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "excerpt": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and...",
+      "date": "2026-12-05",
       "category": "Hotbild",
       "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
     }
   ]
 }
