@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2027-01-01T14:32:20.843Z",
+  "lastUpdated": "2027-01-02T13:02:34.650Z",
   "articles": [
     {
-      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
-      "excerpt": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical...",
-      "date": "2027-01-01",
+      "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+      "excerpt": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker...",
+      "date": "2027-01-02",
       "category": "Hotbild",
       "source": "The Hacker News",
-      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+      "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
     },
     {
       "title": "NCSC – CERT-SE veckobrev v.51",
@@ -26,14 +26,6 @@
       "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
     },
     {
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "excerpt": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became...",
-      "date": "2026-12-31",
-      "category": "Hotbild",
-      "source": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
-    },
-    {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
       "excerpt": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic,...",
       "date": "2026-12-30",
@@ -48,6 +40,14 @@
       "category": "Varning",
       "source": "CERT-SE",
       "link": "https://www.cert.se/2026/12/ncsc-cert-se-veckobrev-v50.html"
+    },
+    {
+      "title": "Kritisk sårbarhet i FortiManager och FortiAnalyzer",
+      "excerpt": "Fortinet har publicerat säkerhetsuppdateringar, vilket inkluderar information om en kritisk sårbarhet som påverkar FortiManager och FortiAnalyzer. [1]",
+      "date": "2026-12-11",
+      "category": "Varning",
+      "source": "CERT-SE",
+      "link": "https://www.cert.se/2026/12/kritisk-sarbarhet-i-fortimanager-och-fortianalyzer.html"
     }
   ]
 }
